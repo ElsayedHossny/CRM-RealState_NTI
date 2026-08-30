@@ -1,4 +1,4 @@
-![CRM Real Estate Project](./assets/CRM_RealState.png)
+![CRM Real Estate Project](./CRM_RealState.png)
 
 # 🏠 Real Estate CRM — Property Management System
 
